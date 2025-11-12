@@ -1,0 +1,9 @@
+# Dependências principais do projeto "whats"
+# Versões sugeridas com base no ambiente de desenvolvimento
+Flask==3.1.2
+python-dotenv==1.2.1
+requests==2.32.5
+google-genai==1.49.0
+
+# Observação: executar `pip install -r requirements.txt` dentro do ambiente virtual
+#+ opcional: inclua ferramentas de dev/test como pytest, black, isort quando necessário
